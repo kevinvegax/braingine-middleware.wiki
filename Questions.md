@@ -1,2 +1,4 @@
 - Which SAP products are you gonna use
+- Are you gonna give us environments?
 - Which protocol? OData, SOAP, RFC/RPC,
+- Where do I need to send the alert?
