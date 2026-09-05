@@ -1,0 +1,2 @@
+- Which SAP products are you gonna use
+- Which protocol? OData, SOAP, RFC/RPC,
